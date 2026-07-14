@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Cisco_MD5_DES",
+        "version": "3",
+        "security_level": "authPriv",
+        "username": "usuario1",
+        "auth_protocol": "MD5",
+        "auth_password": "Admin123",
+        "priv_protocol": "DES",
+        "priv_password": "Admin123"
+    },
+    {
+        "name": "Cisco_SHA_AES",
+        "version": "3",
+        "security_level": "authPriv",
+        "username": "usuario2",
+        "auth_protocol": "SHA",
+        "auth_password": "Admin456",
+        "priv_protocol": "AES",
+        "priv_password": "Admin456"
+    },
+    {
+        "name": "Linux_MD5_DES",
+        "version": "3",
+        "security_level": "authPriv",
+        "username": "usuarioPC1",
+        "auth_protocol": "MD5",
+        "auth_password": "Admin123",
+        "priv_protocol": "DES",
+        "priv_password": "Admin123"
+    }
+]

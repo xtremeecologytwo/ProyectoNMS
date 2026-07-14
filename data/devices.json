@@ -1,0 +1,32 @@
+[
+    {
+        "name": "PC1",
+        "ip": "10.0.0.2",
+        "profile": "Linux_MD5_DES",
+        "port": 161
+    },
+    {
+        "name": "R1",
+        "ip": "10.0.0.1",
+        "profile": "Cisco_MD5_DES",
+        "port": 161
+    },
+    {
+        "name": "R2",
+        "ip": "192.168.1.1",
+        "profile": "Cisco_MD5_DES",
+        "port": 161
+    },
+    {
+        "name": "R3",
+        "ip": "172.16.0.1",
+        "profile": "Cisco_MD5_DES",
+        "port": 161
+    },
+    {
+        "name": "R4",
+        "ip": "10.1.24.2",
+        "profile": "Cisco_MD5_DES",
+        "port": 161
+    }
+]
